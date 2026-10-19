@@ -1,0 +1,32 @@
+{
+	"@metadata": {
+		"authors": [
+			"Waitforbabyglobe"
+		]
+	},
+	"itemCount": "Có {{PLURAL:$1|là đối tượng phù hợp|có đối tượng phù hợp}} với mô tả này.",
+	"classPlaceholder": "Vào lớp",
+	"browse": "Hoặc, duyệt bất kỳ lớp nào sau đây:",
+	"noFiltersDefined": "Không có bộ lọc nào được định nghĩa cho lớp này.",
+	"addFilter": "Thêm vào bộ lọc",
+	"viewQuery": "Xem truy vấn SPARQL",
+	"noItems": "Không có sản phẩm nào phù hợp với mô tả này.",
+	"displayItemsError": "Việc cố gắng hiển thị danh sách các mục đã mất quá nhiều thời gian; vui lòng xem xét thêm các bộ lọc.",
+	"gettingValues": "Đang lấy giá trị cho bộ lọc $1 ...",
+	"filterValuePlaceholder": "Nhập giá trị bộ lọc",
+	"customFilterValue": "Bạn cũng có thể chọn một giá trị tùy chỉnh cho bộ lọc này:",
+	"noAdditionalValues": "Không có giá trị bổ sung nào cho bộ lọc $1 .",
+	"filterError": "Việc cố gắng để có được các giá trị mất thì quá lâu cho bộ lọc $1.",
+	"filterTimeout": "(Việc lấy đầy đủ các giá trị cho bộ lọc $1 mất quá nhiều thời gian; thay vào đó, đây là một tập hợp có thể chưa đầy đủ.)",
+	"selectValue": "Chọn giá trị cho $1:",
+	"selectAdditionalValue": "Chọn một giá trị bổ sung cho $1:",
+	"noValue": "Vô giá trị",
+	"changeClassNote": "(Lưu ý: nếu bạn thay đổi lớp, bạn sẽ mất đi bộ lọc hiện tại.)",
+	"specificClass": "Chuyển sang một lớp cụ thể hơn:",
+	"generalClass": "Chuyển sang một lớp tổng quát hơn:",
+	"viewList": "Xem danh sách các mặt hàng",
+	"backToMain": "Trở lại trang chính",
+	"results": "( {{PLURAL:$1| 1 kết quả| $1 kết quả}})",
+	"applyLinkedFilter": "Áp dụng bộ lọc cho $1",
+	"chooseLinkedFilter": "Chọn bộ lọc từ một trong các lớp sau:"
+}

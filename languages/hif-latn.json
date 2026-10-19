@@ -15,6 +15,8 @@
 	"noItems": "Ii  description ke koi item nai match kare hai.",
 	"displayItemsError": "Item ke suchi ke dekhae ke try kare me kuchh jaada time lagaa; meharbaani kar ke aur filter ke jorro.",
 	"gettingValues": "Filter $1 ke khatir value laawa jaaawe hai...",
+	"filterValuePlaceholder": "Filter value ke enter karo",
+	"customFilterValue": "Aap ii filter ke khaatir ek custom value ke bhi chune saktaa hae:",
 	"noAdditionalValues": "Filter $1 ke khatir aur value nai hai.",
 	"filterError": "Filter $1 ke value laae me bahut time lagaa.",
 	"filterTimeout": "Filter $1 ke puura value laae me bahut jaada time lagaa; ii khatir hian ek possibly incomplete set hai.",
@@ -25,6 +27,7 @@
 	"specificClass": "Ek aur specific class me badlo:",
 	"generalClass": "Ek aur jaada general class me badlo:",
 	"viewList": "Items ke suchi ke dekho",
+	"backToMain": "Pahila panna pe lauto",
 	"results": "({{PLURAL:$1|1 result|$1 results}})",
 	"applyLinkedFilter": "$1 ke filter karo",
 	"chooseLinkedFilter": "Ii sab classes me se ek filter ke choose karo:"
